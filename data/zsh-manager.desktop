@@ -1,0 +1,21 @@
+[Desktop Entry]
+Type=Application
+Name=Zsh Manager
+GenericName=Zsh Configuration Manager
+Comment=Manage the themes, plugins, modules, aliases and options of zsh and Oh My Zsh
+Exec=zsh-manager
+Icon=zsh-manager
+Terminal=false
+Categories=Qt;Settings;
+Keywords=zsh;shell;terminal;theme;plugin;alias;prompt;history;oh my zsh;
+StartupNotify=true
+StartupWMClass=zsh-manager
+Actions=themes;health;
+
+[Desktop Action themes]
+Name=Themes
+Exec=zsh-manager --page themes
+
+[Desktop Action health]
+Name=Sanity Check
+Exec=zsh-manager --page health

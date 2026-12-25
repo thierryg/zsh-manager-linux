@@ -1,0 +1,23 @@
+<RCC>
+  <qresource prefix="/zsh-manager">
+    <file>icons/zsh-manager.svg</file>
+    <file>icons/chevron.svg</file>
+    <file alias="LICENSE">../LICENSE</file>
+    <file alias="help/overview.md">../src/gui/help/overview.md</file>
+    <file alias="help/themes.md">../src/gui/help/themes.md</file>
+    <file alias="help/plugins.md">../src/gui/help/plugins.md</file>
+    <file alias="help/modules.md">../src/gui/help/modules.md</file>
+    <file alias="help/aliases.md">../src/gui/help/aliases.md</file>
+    <file alias="help/settings.md">../src/gui/help/settings.md</file>
+    <file alias="help/options.md">../src/gui/help/options.md</file>
+    <file alias="help/history.md">../src/gui/help/history.md</file>
+    <file alias="help/keys.md">../src/gui/help/keys.md</file>
+    <file alias="help/environment.md">../src/gui/help/environment.md</file>
+    <file alias="help/files.md">../src/gui/help/files.md</file>
+    <file alias="help/health.md">../src/gui/help/health.md</file>
+    <file alias="help/updates.md">../src/gui/help/updates.md</file>
+    <file alias="help/shell.md">../src/gui/help/shell.md</file>
+    <file alias="help/backups.md">../src/gui/help/backups.md</file>
+    <file alias="help/preferences.md">../src/gui/help/preferences.md</file>
+  </qresource>
+</RCC>

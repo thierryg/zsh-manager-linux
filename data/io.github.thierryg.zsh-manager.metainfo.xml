@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.thierryg.zsh-manager</id>
+  <name>Zsh Manager</name>
+  <summary>Manage the configuration of zsh and Oh My Zsh</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <developer_name>Thierry GAYET</developer_name>
+  <description>
+    <p>
+      Zsh Manager edits ~/.zshrc safely: themes with a real preview, plugins,
+      zsh modules, aliases, shell options, key bindings and history. Every
+      change is reviewed and verified by zsh before it is written, and a backup
+      is saved.
+    </p>
+  </description>
+  <launchable type="desktop-id">zsh-manager.desktop</launchable>
+  <url type="homepage">https://github.com/thierryg/zsh-manager-linux</url>
+  <provides>
+    <binary>zsh-manager</binary>
+    <binary>zsh-manager-cli</binary>
+  </provides>
+  <releases>
+    <release version="1.0.0" date="2026-12-25"/>
+  </releases>
+  <content_rating type="oars-1.1"/>
+</component>

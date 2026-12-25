@@ -1,0 +1,8 @@
+<RCC>
+  <qresource prefix="/zsh-manager">
+    <file>catalog/options.json</file>
+    <file>catalog/aliases.json</file>
+    <file alias="catalog/preview.zsh">../src/core/scripts/preview.zsh</file>
+    <file alias="catalog/probe.zsh">../src/core/scripts/probe.zsh</file>
+  </qresource>
+</RCC>
